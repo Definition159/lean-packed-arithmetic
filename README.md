@@ -16,4 +16,4 @@ lake exe cache get
 lake build
 ```
 
-工具链和 Mathlib 提交已固定。源码采用 Apache-2.0 许可证。
+工具链和 Mathlib 提交已固定。源码采用 MIT + NO CLAUDE (MITNC-1.0) 许可证。
